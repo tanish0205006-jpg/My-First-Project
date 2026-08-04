@@ -1,2 +1,3 @@
-# My-First-Project
-Front Page of a bookstore.
+#Lucky Cafe
+Welcome to your Cafe
+
